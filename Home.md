@@ -1,2 +1,1 @@
-
-git clone https://github.com/TekTokTeam/TeKToK;cd TeKToK;chmod +x ins.sh;./ins.sh
+1813391900:AAF47h17kguoyyhoJrRNohxDAE5np2oDESI
